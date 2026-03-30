@@ -1,0 +1,14 @@
+{
+  "name": "chrome-ext-xym",
+  "version": "1.0.0",
+  "description": "Chrome extension for instant word selection translation",
+  "scripts": {
+    "build": "webpack --mode production",
+    "dev": "webpack --mode development --watch"
+  },
+  "devDependencies": {
+    "copy-webpack-plugin": "^12.0.2",
+    "webpack": "^5.97.1",
+    "webpack-cli": "^6.0.1"
+  }
+}
